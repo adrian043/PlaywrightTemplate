@@ -1,0 +1,9 @@
+{
+  "health": {
+    "path": "health"
+  },
+  "knownBug": {
+    "path": "broken-endpoint",
+    "skip": "Describe the server bug here. Delete this field to run the test (and fail) again."
+  }
+}
